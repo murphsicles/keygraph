@@ -2,14 +2,18 @@
 
 generic bounded key graph — nodes, parent edges, layers, position addressing, traversal
 
-Ported from the Rust overlay-broadcast workspace via Dark Factory.
-
 ## Installation
 
 ```
 zorb add @overlay/keygraph
 ```
 
+## Overview
+
+Ported from the Rust overlay-broadcast workspace via Dark Factory.
+Part of the BSV Overlay Network protocol suite.
+
 ## License
 
-MIT OR Apache-2.0
+Open BSV License v5 — see LICENSE for details.
+Copyright (c) 2025-2026 Dr. Craig S. Wright & Dr. Roy Murphy
