@@ -1,6 +1,6 @@
 // Auto-converted from /tmp/overlay-broadcast/crates/keygraph/src/graph.rs
 
-use error::KgError;
+use crate::error::KgError;
 use std::collections::HashMap;
 /// A node identifier, stable for the node's lifetime.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
