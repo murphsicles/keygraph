@@ -1,0 +1,13 @@
+// Auto-converted from /tmp/overlay-broadcast/crates/keygraph/src/error.rs
+
+use thiserror::Error;
+/// Errors from key-graph construction and mutation.
+#[derive(Debug, Error, PartialEq, Eq)]
+pub enum KgError {
+ NoSuchNode,
+ BoundExceeded,
+ Invariant,
+ Cycle,
+ CannotRemoveRoot,
+}
+
