@@ -1,0 +1,9 @@
+[package]
+name = "@overlay/keygraph"
+version = "0.1.0"
+edition = "2026"
+description = "Generic bounded key graph for Zeta — nodes, parent edges, layers, position addressing, traversal, and structural invariants"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/murphsicles/keygraph"
+keywords = ["key-graph", "overlay", "encryption", "tree", "hierarchy"]
+categories = ["cryptography"]
